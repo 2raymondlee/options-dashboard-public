@@ -802,7 +802,7 @@
         <main class="shell">
           <section class="hero">
             <div class="hero-tools">
-              <div class="refresh-chip">Last refreshed December 17, 2026 at 01:28 PM Pacific</div>
+              <div class="refresh-chip">Last refreshed December 18, 2026 at 06:58 AM Pacific</div>
               <button class="refresh-button" type="button" onclick="triggerDashboardRefresh()">Refresh entire dashboard</button>
             </div>
             <h1>Option Strategy Tool Morning Dashboard</h1>
@@ -853,8 +853,8 @@
           
           <section class="timeline single-timeline">
             <section class="alert-panel">
-              <h2>10:00 AM Review</h2>
-              <div class="subtle">Decision read for the active earnings window, with the mature SPY view alongside it.</div>
+              <h2>8:00 AM Review</h2>
+              <div class="subtle">Early read for the active earnings window and the first SPY scan.</div>
               <div class="stack">
                 
                 
@@ -862,9 +862,9 @@
       <header class="card-header">
         <div>
           <h3>SPY Intraday Setup</h3>
-          <div class="subtle">Same-day SPY short-put read for 10:00 AM Pacific</div>
+          <div class="subtle">Same-day SPY short-put read for 8:00 AM Pacific</div>
         </div>
-        <div class="pill-row"><span class="pill pill-danger">Unavailable</span><span class="pill pill-info">Target $0.04</span><span class="pill pill-info">0DTE</span><span class="pill pill-warning">Headline risk</span></div>
+        <div class="pill-row"><span class="pill pill-danger">Unavailable</span><span class="pill pill-info">Target $0.04</span><span class="pill pill-info">0DTE</span></div>
       </header>
       <section class="spy-quote-strip">
         <div class="spy-quote-main">
@@ -919,7 +919,7 @@
             </div>
       <div class="section-block">
         <h4>Warnings</h4>
-        <ul><li>No valid 10:00 AM SPY snapshot is available yet.</li><li>Snapshot underlying_price is missing or invalid.</li><li>Snapshot session_open_price is missing or invalid.</li><li>Snapshot session_vwap is missing or invalid.</li><li>Trend filter failed; SPY does not look flat-to-up right now.</li></ul>
+        <ul><li>No valid 8:00 AM SPY snapshot is available yet.</li><li>Snapshot underlying_price is missing or invalid.</li><li>Snapshot session_open_price is missing or invalid.</li><li>Snapshot session_vwap is missing or invalid.</li><li>Entry window has not opened yet.</li></ul>
       </div>
       <div class="section-block">
         <h4>Macro Events Today</h4>
@@ -984,7 +984,7 @@
             
             <div class="change-card">
               <div class="change-symbol">Since 8:00 AM</div>
-              <div class="change-body">SPY had no meaningful hourly change in the default setup.</div>
+              <div class="change-body">Current live basis is the 8:00 AM snapshot.</div>
             </div>
             
             <div class="change-card">
@@ -994,7 +994,7 @@
             
             <div class="change-card">
               <div class="change-symbol">Since 10:00 AM</div>
-              <div class="change-body">Current live basis is the 10:00 AM snapshot.</div>
+              <div class="change-body">SPY had no meaningful hourly change in the default setup.</div>
             </div>
             </div>
           </section>
@@ -1004,14 +1004,14 @@
       <header class="tracker-header">
         <div>
           <h2>Trump / Administration Market Tracker</h2>
-          <div class="subtle">Fetched 2026-12-17T21:28:49Z</div>
+          <div class="subtle">Fetched 2026-12-18T14:58:38Z</div>
         </div>
         <div class="pill-row">
-          <span class="pill pill-warning">Watch</span>
+          <span class="pill pill-danger">Active</span>
           <span class="pill pill-info">Advisory context only</span>
         </div>
       </header>
-      <div class="tracker-guidance">Administration headline risk is worth monitoring. Re-run before SPY entry and before sizing any earnings short premium.</div>
+      <div class="tracker-guidance">High-sensitivity administration headline risk is present. Re-check SPY 15 minutes after any fresh item and avoid treating small credits as stable.</div>
       
     <table class="data-table tracker-table">
       <thead>
@@ -1024,32 +1024,42 @@
       </thead>
       <tbody>
             <tr>
-              <td><span class="pill pill-warning">Medium</span></td>
+              <td><span class="pill pill-danger">High</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNZi1PZmZ5RjJSVDNRbW80S1RtNnFTSzVYUXQ3cXJkb0U5MWZ1RExxZVdnYVRvR3MwV1VoY3M3RVA1TE5tSTFhZE5pYUJ6ekpvb0hMS05SVlVrcWVJdnlHZUZiYWxOVDlpdC0zTGxLN0tOcTRWT1pVYlF0N29XbFNCX2xoMk14U3FqSl8yM2Rud3VhTFdTZEl3czBsMDZtWXVRMlJXTlZ3?oc=5" target="_blank" rel="noreferrer">Trump is losing Republicans on inflation, but not on immigration - YouGov</a>
-                <div class="tracker-summary">Trump is losing Republicans on inflation, but not on immigration YouGov</div>
+                <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5" target="_blank" rel="noreferrer">US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan - The Guardian</a>
+                <div class="tracker-summary">US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan The Guardian</div>
               </td>
-              <td>Fed / Rates, Labor / Immigration</td>
+              <td>Tariffs / Trade, Sanctions / Geopolitics, Tech / Export Controls</td>
+              <td>Google News market-risk query</td>
+            </tr>
+            
+            <tr>
+              <td><span class="pill pill-danger">High</span></td>
+              <td>
+                <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5" target="_blank" rel="noreferrer">US says China inaccurately quoted Trump on Taiwan - Reuters</a>
+                <div class="tracker-summary">US says China inaccurately quoted Trump on Taiwan Reuters</div>
+              </td>
+              <td>Tariffs / Trade, Sanctions / Geopolitics, Tech / Export Controls</td>
               <td>Google News market-risk query</td>
             </tr>
             
             <tr>
               <td><span class="pill pill-warning">Medium</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5" target="_blank" rel="noreferrer">Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration - CNN</a>
-                <div class="tracker-summary">Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration CNN</div>
+                <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5" target="_blank" rel="noreferrer">The US mid-term election and Trump&#x27;s &quot;excess capacity&quot; tariff scam - Peterson Institute for International Economics</a>
+                <div class="tracker-summary">The US mid-term election and Trump&#x27;s &quot;excess capacity&quot; tariff scam Peterson Institute for International Economics</div>
               </td>
-              <td>Sanctions / Geopolitics</td>
+              <td>Tariffs / Trade</td>
               <td>Google News market-risk query</td>
             </tr>
             
             <tr>
               <td><span class="pill pill-warning">Medium</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdUZyNmo5MVFBaE9MVlZLdFhhSFExTjI5M0JiaE9ubUttejJaX3VXLVNRQ3p4dUlOUU9PSVZ5ZG9lbkZBSmJJS2hzS0R0b2lwWUdnSTItSjhWQ2xQc2JxUmUzMVUtN3NfWUVMOE9MZVE2YTVlRjdGZWFMUVJfZHhzQjkyRktpQm9WZWtzV1kwczBkN3I1UXBTamhnd19zX1BQU1cxOWxsSTJhN1BFdi01OWpkb0djclZsb25OWVR2OThPRTVnZkhoSlFycjBaeFJBTmh6MW5ybw?oc=5" target="_blank" rel="noreferrer">House Democrats assail Trump’s China policy as Congress weighs a new approach to Beijing - The Washington Post</a>
-                <div class="tracker-summary">House Democrats assail Trump’s China policy as Congress weighs a new approach to Beijing The Washington Post</div>
+                <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQNlhGblFLb1hUcWlMa0c5TUM5aXFNMlczVUVzWDZkcFkzVVdjcDFBSDc0azNWQ0gyRGdGZVlLaXJUYW9GdWRjMHZlbk8tUTU4VWxXZU9aa3drWFY5LWZ2S2huRVRrcGJZcXhJemVaa3phbXo1d3dFb0tkcl9rZGtNLUEzZVBvU3Vway1mZnZaaEYwS0xfTU9LV3dzTTFzZU5lU1IwVkdKQ1FKTWZHeVYtUGpR?oc=5" target="_blank" rel="noreferrer">Wyden Targets Trump Tariffs Before He Takes Senate Finance Gavel - Bloomberg Government News</a>
+                <div class="tracker-summary">Wyden Targets Trump Tariffs Before He Takes Senate Finance Gavel Bloomberg Government News</div>
               </td>
-              <td>Tariffs / Trade, Tech / Export Controls</td>
+              <td>Tariffs / Trade</td>
               <td>Google News market-risk query</td>
             </tr>
             
@@ -1076,8 +1086,8 @@
             <tr>
               <td><span class="pill pill-neutral">Low</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGRtdnNVNXU5S1U1Q3BobkYtTlVYdFc4Wm13RFc5djRqWk10aFZEOHZrZVlxZHJCSEx4cHNPU2ctQVFRakw3Z2JpZzdNZW0zNzdlMGF4ekR4S0J3NlpaTjJBRHRqYjQwcFdSZUhiRm4xblJiNlpObmN0SUtaTG1nU2xWYXdNRzZXT1E4UDV0WWlGUHFkRGpfeGZCLXRESkN4VnhiUmpVYk4wdUd2a3ZaaS1la0FjUDktVUxQeGJ4OXFNNDdQOVo5RnlZLTVtbTJqYlR0SDRtZ29ENGZ3ODB6R2pB?oc=5" target="_blank" rel="noreferrer">More people left the US than moved into it amid Trump&#x27;s immigration crackdown, census data show - WKMG</a>
-                <div class="tracker-summary">More people left the US than moved into it amid Trump&#x27;s immigration crackdown, census data show WKMG</div>
+                <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPc1Y5d2trZjdsZFQtZXpnbUtPc2tETU9FaTlxU2JfSHQ0U0gxSEtBazIwN0FhdGJBYU1wMm1vWUZMTm9HbmV4YUVFWmFjV3pvRXZrVWM3V1hXaEdZMXBqbzgzWlZfVzNMRVRGNGlaZmhvTzk1aURNc051R01TV1haQVdycFBQMkRtRHVjNG1QdTFiZnRya0IzOHB4TTNSMlo1ZTNKaFloTGtWanQ2TWtiemJpRFpYODdHSDY3YUtXRjlTMGdJd1ZwZThTeF9FeEE?oc=5" target="_blank" rel="noreferrer">Oregon legislation would bar Trump’s immigration workers from holding public jobs - Oregon Capital Chronicle</a>
+                <div class="tracker-summary">Oregon legislation would bar Trump’s immigration workers from holding public jobs Oregon Capital Chronicle</div>
               </td>
               <td>Labor / Immigration</td>
               <td>Google News market-risk query</td>
@@ -1086,18 +1096,8 @@
             <tr>
               <td><span class="pill pill-neutral">Low</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2tyY2c5NWtGVXpUbTJnWFlWelM0OU5MVXZWMXNsNFloOVZuWEJTbUFtQ1VxbWNlZ3pWX3ZXVHNxS2V4RktFOUhScC14QTM4R2ZfTWhwZzZNUVcxWXBCSGFuV3pVb212cWpKSWR5R0RwTmhxaFF0YVZuUzFKSjNaWUVwWG5kZmZBd0tzaTR0d01pbFhVcnFQNmJGSk9UYkNrU1JaZUZPUnliQ1ByUGU0SVdsY0J4M0lnOURVSjVR?oc=5" target="_blank" rel="noreferrer">Could Trump and Congress compromise on immigration? How a deal could be reached. - Congressman Thomas Suozzi | (.gov)</a>
-                <div class="tracker-summary">Could Trump and Congress compromise on immigration? How a deal could be reached. Congressman Thomas Suozzi | (.gov)</div>
-              </td>
-              <td>Labor / Immigration</td>
-              <td>Google News market-risk query</td>
-            </tr>
-            
-            <tr>
-              <td><span class="pill pill-neutral">Low</span></td>
-              <td>
-                <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOWjdnanpodW9fSkxSNjkxVy1UU3pjWE5CQjZ2Uml6X3NQeTQ0QVVBMlJUWlVucEh4Z09RVjFvWGlIVnliU2JoaWljT2tHTHBVVlpyNHdSb21WS1dYRGFrYTk2MlZQTGQ3cmJXbXFfY05wTm96ZlpwZmFUQWtYeTlkYzhTSFNBcGlocHpaTHRoX0c5dkkyVUMtX0htVUxqWm1TeW5pcHdnQm96NlhtN09FSlZHLUp6dWlGVGFCT0dEUkI0YWxnaDJ4SWVzdnZMUdIB0wFBVV95cUxPRW5fME5HZW1zS3R3TEtDQzRzQ0MtSW5ySmoyYWhNanRHNG12eUNPRWJHOHF1SjZCUTV2MF82NXV2SjYzTDVIS2loQjBwT1RvWDlxcDhTeWtUN1hFV0hTNVd5cTZjQkc4QWc1VDdQai1qazNjNFBHbTE3Q3FuRXNhdEdKWXc0YWhubmR1RFRMQjRIYjJ3OXdsdFVZSDhTN0g3YWxxR0lQc1NSVjc3dGJuXzd1bjlRWlhWVXR6c29TTkdDTndWQjQ1LTJnUHZwVXBaeGdR?oc=5" target="_blank" rel="noreferrer">US population grew at slowest rate in history amid Trump immigration crackdown - The Hill</a>
-                <div class="tracker-summary">US population grew at slowest rate in history amid Trump immigration crackdown The Hill</div>
+                <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlBCTjZvZE1jbTA5ZU12aV9hUUVsWmNXVGVnNnRBOThYYURoY296dndKV2hVUk1OV3p0c1QtbHlnQmdrMXVxWTZsUTZNLWJVZHZkejFTcDFGX1djRDF6ZzJBOWVKd2RvUi1saTBiT2ZHQndIMkVrekpnN0pyYVVJeXhCWDI?oc=5" target="_blank" rel="noreferrer">How Trump’s Immigration Policies Slowed U.S. Population Growth - The New York Times</a>
+                <div class="tracker-summary">How Trump’s Immigration Policies Slowed U.S. Population Growth The New York Times</div>
               </td>
               <td>Labor / Immigration</td>
               <td>Google News market-risk query</td>
