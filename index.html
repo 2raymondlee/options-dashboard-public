@@ -802,7 +802,7 @@
         <main class="shell">
           <section class="hero">
             <div class="hero-tools">
-              <div class="refresh-chip">Last refreshed December 30, 2026 at 01:26 PM Pacific</div>
+              <div class="refresh-chip">Last refreshed December 31, 2026 at 07:02 AM Pacific</div>
               <button class="refresh-button" type="button" onclick="triggerDashboardRefresh()">Refresh entire dashboard</button>
             </div>
             <h1>Option Strategy Tool Morning Dashboard</h1>
@@ -881,8 +881,8 @@
           
           <section class="timeline single-timeline">
             <section class="alert-panel">
-              <h2>10:00 AM Review</h2>
-              <div class="subtle">Decision read for the active earnings window, with the mature SPY view alongside it.</div>
+              <h2>8:00 AM Review</h2>
+              <div class="subtle">Early read for the active earnings window and the first SPY scan.</div>
               <div class="stack">
                 
                 
@@ -890,9 +890,9 @@
       <header class="card-header">
         <div>
           <h3>SPY Intraday Setup</h3>
-          <div class="subtle">Same-day SPY short-put read for 10:00 AM Pacific</div>
+          <div class="subtle">Same-day SPY short-put read for 8:00 AM Pacific</div>
         </div>
-        <div class="pill-row"><span class="pill pill-danger">Unavailable</span><span class="pill pill-info">Target $0.04</span><span class="pill pill-info">0DTE</span><span class="pill pill-warning">Headline risk</span></div>
+        <div class="pill-row"><span class="pill pill-danger">Unavailable</span><span class="pill pill-info">Target $0.04</span><span class="pill pill-info">0DTE</span></div>
       </header>
       <section class="spy-quote-strip">
         <div class="spy-quote-main">
@@ -947,7 +947,7 @@
             </div>
       <div class="section-block">
         <h4>Warnings</h4>
-        <ul><li>No valid 10:00 AM SPY snapshot is available yet.</li><li>Snapshot underlying_price is missing or invalid.</li><li>Snapshot session_open_price is missing or invalid.</li><li>Snapshot session_vwap is missing or invalid.</li><li>Trend filter failed; SPY does not look flat-to-up right now.</li></ul>
+        <ul><li>No valid 8:00 AM SPY snapshot is available yet.</li><li>Snapshot underlying_price is missing or invalid.</li><li>Snapshot session_open_price is missing or invalid.</li><li>Snapshot session_vwap is missing or invalid.</li><li>Entry window has not opened yet.</li></ul>
       </div>
       <div class="section-block">
         <h4>Macro Events Today</h4>
@@ -1040,7 +1040,7 @@
             
             <div class="change-card">
               <div class="change-symbol">Since 8:00 AM</div>
-              <div class="change-body">SPY had no meaningful hourly change in the default setup.</div>
+              <div class="change-body">Current live basis is the 8:00 AM snapshot.</div>
             </div>
             
             <div class="change-card">
@@ -1050,7 +1050,7 @@
             
             <div class="change-card">
               <div class="change-symbol">Since 10:00 AM</div>
-              <div class="change-body">Current live basis is the 10:00 AM snapshot.</div>
+              <div class="change-body">SPY had no meaningful hourly change in the default setup.</div>
             </div>
             </div>
           </section>
@@ -1060,7 +1060,7 @@
       <header class="tracker-header">
         <div>
           <h2>Trump / Administration Market Tracker</h2>
-          <div class="subtle">Fetched 2026-12-30T21:26:48Z</div>
+          <div class="subtle">Fetched 2026-12-31T15:02:34Z</div>
         </div>
         <div class="pill-row">
           <span class="pill pill-danger">Active</span>
@@ -1082,6 +1082,16 @@
             <tr>
               <td><span class="pill pill-danger">High</span></td>
               <td>
+                <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5" target="_blank" rel="noreferrer">China&#x27;s Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters</a>
+                <div class="tracker-summary">China&#x27;s Xi calls for peaceful Taiwan ties as Trump remarks stir concern Reuters</div>
+              </td>
+              <td>Tariffs / Trade, Sanctions / Geopolitics, Tech / Export Controls</td>
+              <td>Google News market-risk query</td>
+            </tr>
+            
+            <tr>
+              <td><span class="pill pill-danger">High</span></td>
+              <td>
                 <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkwwYVNhM3RsWTFSLTNfR2Fxb0R4YTVlcGNLdXlCMGI0THQ0a2xIaWhHaWpRUW41SjQtXzF0YlJBQ1ZXZUFPZERCNVhTQUJySUFOeTg3QWk2WUR5OGdwczJ4eXF5Yl8zQ202VE4tVnNlTTdnRWM1M3NmMUoyVk11TDVLeERSWWJlUHZJU003Mzl0Z3phWnBrWTdBMWZWb0p6RE5JZElBRG10TnpkclE?oc=5" target="_blank" rel="noreferrer">Looking back: The lasting effects of Trump&#x27;s tariff war with China - NPR</a>
                 <div class="tracker-summary">Looking back: The lasting effects of Trump&#x27;s tariff war with China NPR</div>
               </td>
@@ -1090,70 +1100,60 @@
             </tr>
             
             <tr>
-              <td><span class="pill pill-danger">High</span></td>
+              <td><span class="pill pill-warning">Medium</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTZvME9yRmRTaXdXa3JtYnU0clZFM2NxNTZvY1F2N25PQTY5Y3ZvbDNTeVVBSDN2TkhtenFpdE1rNkFaMXJKcWpqYzBKQ0h1VHZZSlJJRnp0VHFNYW5KY3gyMmVUbUE2LVVjS0Z0NE5tSW9hYTdJUTd1UWpRWVd6dHNaYXZ6WmVYaHh1VWNCWQ?oc=5" target="_blank" rel="noreferrer">Why does Trump keep calling Taiwan part of China? - CNN</a>
-                <div class="tracker-summary">Why does Trump keep calling Taiwan part of China? CNN</div>
+                <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5" target="_blank" rel="noreferrer">Copper prices jump after Trump tariff announcement - Axios</a>
+                <div class="tracker-summary">Copper prices jump after Trump tariff announcement Axios</div>
               </td>
-              <td>Tariffs / Trade, Sanctions / Geopolitics, Tech / Export Controls</td>
-              <td>Google News market-risk query</td>
-            </tr>
-            
-            <tr>
-              <td><span class="pill pill-danger">High</span></td>
-              <td>
-                <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQVlBkRGktWjBDMHVweDVqbzhCMWF2SElINkpCNS1wand1aVVzUWUzSnVUU0doaHg0TDIzaGFOaDY4LXFBTnRqR3BKdVM2akoxUzU0ckZfSVFma0FDeUlKaThHQXdzMFlySE00czNqN2tIenhYVVZtcFJvR3RhekMwM2FpYUhlZXd5UXRnS0dkaWF0ckUwb3FGNUM3aGR4ajhrdG9lU0hn?oc=5" target="_blank" rel="noreferrer">Trump said US powerless if China attacked Taiwan, analyst says - Anadolu Ajansı</a>
-                <div class="tracker-summary">Trump said US powerless if China attacked Taiwan, analyst says Anadolu Ajansı</div>
-              </td>
-              <td>Tariffs / Trade, Sanctions / Geopolitics, Tech / Export Controls</td>
-              <td>Google News market-risk query</td>
-            </tr>
-            
-            <tr>
-              <td><span class="pill pill-danger">High</span></td>
-              <td>
-                <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNRE1jUnhZM0JncHR4RmIzOUo1QUZONDM5dEs3RGpxN1Y5TlBBVzRVSHNUQWxvRjdqN05yMjd5N3ZDTjMyM1VEd3VNeWtieFRIdTBjWF9SU2JjZ0hERkFGNnpHeEtlQUhfUGdEQWVSNm84NkoxemhxOHJnVVQxMlJoS3Q5eVhIRGgtc1VUTFFfY1hOaVFIcnVYOXJrWkxISFhIRi1ZbzcxNEQ1NVdN?oc=5" target="_blank" rel="noreferrer">Taiwan pushes back against Trump’s suggestions the island is part of China - PBS</a>
-                <div class="tracker-summary">Taiwan pushes back against Trump’s suggestions the island is part of China PBS</div>
-              </td>
-              <td>Tariffs / Trade, Sanctions / Geopolitics, Tech / Export Controls</td>
+              <td>Tariffs / Trade</td>
               <td>Google News market-risk query</td>
             </tr>
             
             <tr>
               <td><span class="pill pill-warning">Medium</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQME9xeFNyWHZSQjg0b1ZyemhqN0hNZ3R2VFd2ZUx0U1Q2OTk0T0tMVzVaQXBab29mMEhUUTdiTlhFVk0zSnM3dDBJaDJZcnBKTmVfSWVCSUdQWDM0N00wYzYwMXdFcVktWDB6dFBuTU16eF9SYzM1dUVJTG5zbDdCNXZUeENQdDBpRzhfQ1pxWjlzLWpTRVRweEQ1SDN4TlpFODhCdXlaNTFUSk9rZWxz?oc=5" target="_blank" rel="noreferrer">Opinion | Trump is drowning his biggest foreign policy win in a disgraceful oil grab - The Washington Post</a>
-                <div class="tracker-summary">Opinion | Trump is drowning his biggest foreign policy win in a disgraceful oil grab The Washington Post</div>
+                <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5" target="_blank" rel="noreferrer">Trump shocks markets with new copper tariffs, causing prices to surge - NBC News</a>
+                <div class="tracker-summary">Trump shocks markets with new copper tariffs, causing prices to surge NBC News</div>
               </td>
-              <td>Energy</td>
+              <td>Tariffs / Trade</td>
               <td>Google News market-risk query</td>
             </tr>
             
             <tr>
               <td><span class="pill pill-warning">Medium</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5qSFNhcDBPRmo0WDNQOWNTOHlpSVVYUTRvYjhmdmRDT2JZZGlnSXhWdnJaN3NqcnB4UXotVnhHQ0hxaDFRQkVnbGhVSDQyTVl1M3U4bENSRWJIV1ZvVEpFQ0ZxTUQzaXM4VElhY2hHdDRLejNCUFJF0gF8QVVfeXFMTnZMcDNZWlVOelpMVmw0RnhGOTNiUVRuaU1lMnQwRHpCek0zMXFwOHViT2F4VU82UExQUmM4anNLallhY3BIQXYxUFdjUFdjU2dFQXl3OVBvTVdLS2lVX2lmSTdDcjZEalhRYUxaNXU1UEc4eXlac2xPRTVzcg?oc=5" target="_blank" rel="noreferrer">How Trump is wielding Venezuela&#x27;s oil to push for regime change in Cuba - CNBC</a>
-                <div class="tracker-summary">How Trump is wielding Venezuela&#x27;s oil to push for regime change in Cuba CNBC</div>
+                <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5" target="_blank" rel="noreferrer">Trump hits refined copper imports with 15% tariff - Reuters</a>
+                <div class="tracker-summary">Trump hits refined copper imports with 15% tariff Reuters</div>
               </td>
-              <td>Energy</td>
+              <td>Tariffs / Trade</td>
               <td>Google News market-risk query</td>
             </tr>
             
             <tr>
               <td><span class="pill pill-warning">Medium</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWVOWXE3UVl2RzQ3N05qbGMxcGJCeTBhLWdvRVJBOTJLMzk3bU9JU0lGN19vZE9GUEE4Tmo3OHFacG0zdVBEM0RScDhEOTJvZEYwVkdXd2w2VHpyU19uWWJ5QlM4TzdmTHpmMU0tQTV1TV9DdDNzNHgxVXF0dzVZQXVfUXpxUFpCYzlrMXpmQkM3ZXp3MmhLU0hBREQ1MU41bDVUOV82WFc5ai15REt1WWxqalk2QdIBuwFBVV95cUxPbTl6OWZyMnctXzVySEtTOXlTdWR4d2otWERwYUhQR2liSnJRUlk3dnNqQTFBeHB1VzROTkZVOHY4X1NYWi1XMUotMXhsdlpOdU96ZG5XVHR2TGRvRWp5R0hkZkhqay0wOG5EVXhtV1kwMzZMRFVGeU1tZDc4VUlZOVpKRUk2WkhuLWV6dC1lUDMwamphbjFSRzJaSGh5bWtfQzlCQmJyNWpNOFdFLVM1czFBWnlxOXNDbEFr?oc=5" target="_blank" rel="noreferrer">Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts - Al Jazeera</a>
-                <div class="tracker-summary">Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts Al Jazeera</div>
+                <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5" target="_blank" rel="noreferrer">Copper prices surge as Trump puts 15% tariff on refined product - CNBC</a>
+                <div class="tracker-summary">Copper prices surge as Trump puts 15% tariff on refined product CNBC</div>
               </td>
-              <td>Tariffs / Trade, Tech / Export Controls</td>
+              <td>Tariffs / Trade</td>
               <td>Google News market-risk query</td>
             </tr>
             
             <tr>
               <td><span class="pill pill-warning">Medium</span></td>
               <td>
-                <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5" target="_blank" rel="noreferrer">Trump will not sign China AI chip bill but will let it become law - Reuters</a>
-                <div class="tracker-summary">Trump will not sign China AI chip bill but will let it become law Reuters</div>
+                <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVlESm1TODV3dW1UU1dnZ2RCS3dFbDFoa1JSS2E3azFJNlEtQmJuM2IzUm1CQ0VRdVdGRGJyeGdpWDR1VkwxdGoyckZvSlFna184enJVSHZNRU9aSDNaYVBaNmtUTi1sbVd4cUNYSmVqcGFkYUdBeHB5TUhfWkU3WjBOaVNXSjNjZHZmRWpLTG9xZTFNUEs1dXBwUE1IeDRsM1k2VEhB?oc=5" target="_blank" rel="noreferrer">Trump’s Tariff Flipped Copper’s Whole Year in One Night - Yahoo Finance</a>
+                <div class="tracker-summary">Trump’s Tariff Flipped Copper’s Whole Year in One Night Yahoo Finance</div>
+              </td>
+              <td>Tariffs / Trade</td>
+              <td>Google News market-risk query</td>
+            </tr>
+            
+            <tr>
+              <td><span class="pill pill-warning">Medium</span></td>
+              <td>
+                <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE4tVWJpVzh4cHh1SkRoa2NIa1RVTUROWGVQcHlXUWVwM2FLMjhxTWpZWTR4ZUpsRWcxMjBzeEFzTEdVUWpNQ3ZYcENjNnpFRkJESFVqa3ZTY3NoN1hKM2F2akVjT3d0aHFBbGJ6OUVNdUtrbGNkNmlRV1hLNXAxUQ?oc=5" target="_blank" rel="noreferrer">U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets - The New York Times</a>
+                <div class="tracker-summary">U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets The New York Times</div>
               </td>
               <td>Tariffs / Trade, Tech / Export Controls</td>
               <td>Google News market-risk query</td>
